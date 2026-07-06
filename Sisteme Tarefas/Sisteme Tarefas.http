@@ -1,0 +1,6 @@
+@Sisteme_Tarefas_HostAddress = http://localhost:5137
+
+GET {{Sisteme_Tarefas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
